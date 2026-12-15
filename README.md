@@ -35,7 +35,7 @@ I am a PMP®-certified Project Manager at ABB Limited Bangladesh, working across
 | [Universal Font Installer](https://github.com/Hasnat26/Universal-Font-Installer) | One-command Bengali font installation across Windows, Linux and macOS |
 | [Gmail Organizer](https://github.com/Hasnat26/gmail-organizer) | Review-first Gmail labels and filters managed from Google Sheets |
 | [Blogger SEO Autopilot](https://github.com/Hasnat26/blogger-seo-autopilot-tool) | Human-approved SEO and publishing automation for Blogger |
-| [Job Search Automation](https://github.com/Hasnat26/job-search-automation) | Evidence-aware CV preparation and private job tracking |
+| [Job Search Automation](https://github.com/Hasnat26/job-search-automation) | Evidence-aware CV parser and private job tracker |
 | [US Shorts Studio](https://github.com/Hasnat26/US-Shorts-Studio) | Code-driven watercolour animation pipeline |
 | [DokanTools](https://github.com/Hasnat26/DokanTools) | **Pilot build:** shop sales, inventory and customer ledger workflows |
 
