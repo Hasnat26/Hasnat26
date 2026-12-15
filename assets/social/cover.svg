@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091323"/><stop offset="1" stop-color="#172a4a"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" opacity=".06"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <circle cx="1035" cy="178" r="180" fill="#527dbd" opacity=".14"/>
+  <text x="64" y="77" fill="#d9bd84" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">PROJECT DELIVERY · INDUSTRIAL AUTOMATION</text>
+  <text x="64" y="151" fill="#fff" font-family="Arial,sans-serif" font-size="60" font-weight="700">Md. Abul Hasnat, PMP</text>
+  <text x="64" y="201" fill="#c4d0e1" font-family="Arial,sans-serif" font-size="25">EPC · Electrification · DCS/SCADA · AI for Engineering</text>
+  <rect x="64" y="246" width="168" height="42" rx="21" fill="#fff" opacity=".11" stroke="#d9bd84"/>
+  <text x="148" y="273" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">14+ YEARS</text>
+  <rect x="248" y="246" width="156" height="42" rx="21" fill="#fff" opacity=".11" stroke="#d9bd84"/>
+  <text x="326" y="273" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">BANGLADESH</text>
+  <path d="M833 218h302M854 183h112m36 0h110M875 147h178" stroke="#6d8bb7" stroke-width="2" opacity=".6"/>
+  <circle cx="854" cy="183" r="13" fill="#d9bd84"/><circle cx="1002" cy="183" r="13" fill="#86a8df"/>
+  <circle cx="1052" cy="147" r="13" fill="#6bc0a1"/><circle cx="875" cy="147" r="13" fill="#d9bd84"/>
+  <circle cx="833" cy="218" r="13" fill="#6bc0a1"/><circle cx="1135" cy="218" r="13" fill="#86a8df"/>
+  <rect x="849" y="77" width="254" height="39" rx="19" fill="#fff" opacity=".08" stroke="#ffffff" stroke-opacity=".2"/>
+  <text x="976" y="102" text-anchor="middle" fill="#dfe8f4" font-family="Arial,sans-serif" font-size="14" font-weight="700">PLAN → ENGINEER → DELIVER</text>
+</svg>

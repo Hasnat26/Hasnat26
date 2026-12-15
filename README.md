@@ -1,60 +1,63 @@
-# Md. Abul Hasnat
+<div align="center">
 
-## PMP® Certified Project Manager | Industrial Automation | DCS | SCADA | AI for Engineering
+<img src="assets/social/cover.svg" alt="Md. Abul Hasnat, PMP: project delivery, industrial automation, electrification and AI for engineering" width="100%">
 
-Project Manager with 14+ years of experience delivering Industrial Automation, DCS, SCADA, Electrification, and EPC projects across Cement, Steel, Paper, Oil & Gas, and Process Industries.
+# Md. Abul Hasnat, PMP
 
-This GitHub profile is dedicated to AI for Engineering, technical documentation, project management resources, and practical engineering solutions based on industrial project experience.
+**Project Manager · Industrial Automation · Electrification · EPC**
 
----
+14+ years delivering complex industrial projects and building practical engineering tools.
 
-## Core Expertise
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20website-2563eb?style=for-the-badge&logo=githubpages&logoColor=white)](https://hasnat26.github.io/project-manager-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasnat26)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-c9a86a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hasnat.ece26@gmail.com)
 
-- Industrial Automation
-- ABB Ability™ System 800xA DCS
-- DCS & SCADA Systems
-- Functional Design Specifications (FDS)
-- Factory Acceptance Test (FAT)
-- Site Acceptance Test (SAT)
-- Commissioning & Start-up
-- EPC Project Delivery
-- Project Planning & Controls
-- Technical Documentation
-- AI for Engineering
-- Digital Transformation
+[About](#about) · [Selected projects](#selected-projects) · [Expertise](#expertise) · [Contact](#contact)
+
+</div>
 
 ---
 
-## Featured Projects
+## About
 
-- [AI Job Search Automation](https://github.com/Hasnat26/job-search-automation)
+I am a PMP®-certified Project Manager at ABB Limited Bangladesh, working across industrial automation, electrification and EPC delivery. This profile brings together selected project work and practical tools for project management, engineering workflows and digital transformation.
 
----
+| 14+ years | USD 33M+ | 230 kV | 8 sectors |
+|:--:|:--:|:--:|:--:|
+| Industry experience | Project portfolio | GIS substation delivery | Cross-industry delivery |
+
+## Selected projects
+
+| Project | Focus |
+|---|---|
+| [Project Manager Portfolio](https://github.com/Hasnat26/project-manager-portfolio) | Project delivery, industrial automation, electrification and EPC |
+| [Pore Ar Sajao](https://github.com/Hasnat26/pore-ar-sajao) | Bengali reading game for young children |
+| [Universal Font Installer](https://github.com/Hasnat26/Universal-Font-Installer) | One-command Bengali font installation across Windows, Linux and macOS |
+| [Gmail Organizer](https://github.com/Hasnat26/gmail-organizer) | Review-first Gmail labels and filters managed from Google Sheets |
+| [Blogger SEO Autopilot](https://github.com/Hasnat26/blogger-seo-autopilot-tool) | Human-approved SEO and publishing automation for Blogger |
+| [Job Search Automation](https://github.com/Hasnat26/job-search-automation) | Evidence-aware CV preparation and private job tracking |
+| [US Shorts Studio](https://github.com/Hasnat26/US-Shorts-Studio) | Code-driven watercolour animation pipeline |
+| [DokanTools](https://github.com/Hasnat26/DokanTools) | **Pilot build:** shop sales, inventory and customer ledger workflows |
+
+## Expertise
+
+- **Project delivery:** planning, cost and schedule control, risk, contracts, FAT, SAT, commissioning and handover
+- **Automation:** DCS, SCADA, QCS, PLC/SIS, drives and instrumentation
+- **Electrification:** GIS substations, MV/LV systems, protection and control
+- **Digital transformation:** AI-assisted engineering documentation and practical workflow automation
 
 ## Industries
 
-- Cement
-- Steel
-- Paper
-- Oil & Gas
-- Process Industries
+Oil and gas · Power and utilities · Steel · Cement · Paper · Textile · Food and beverage · Process industries
 
----
+## Current focus
 
-## Current Focus
+- Applying AI to engineering workflows and technical documentation
+- Engineering knowledge management and project delivery optimization
+- Practical automation tools with clear privacy and human-review boundaries
 
-- Applying AI to engineering workflows
-- AI-assisted technical documentation
-- Engineering knowledge management
-- Project delivery optimization
-- Automation project digitalization
+## Contact
 
----
-
-## Connect
-
-📍 Dhaka, Bangladesh
-
-💼 Project Manager, ABB
-
-🔗 LinkedIn: https://linkedin.com/in/hasnat26
+- **Portfolio:** [hasnat26.github.io/project-manager-portfolio](https://hasnat26.github.io/project-manager-portfolio/)
+- **LinkedIn:** [linkedin.com/in/hasnat26](https://www.linkedin.com/in/hasnat26)
+- **Email:** [hasnat.ece26@gmail.com](mailto:hasnat.ece26@gmail.com)
